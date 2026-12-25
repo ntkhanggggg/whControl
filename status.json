@@ -1,4 +1,5 @@
 {
   "autoWaybill": true,
-  "auotNoteFileOB": true
+  "auotNoteFileOB": true,
+  "videoGuard": true
 }
